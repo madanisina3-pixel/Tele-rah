@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: TELE RAH",
+  "description": "An unofficial elegant Telegram client (Plus Messenger) with proxies, custom tabs, profile search tools, and original Telegram connection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
